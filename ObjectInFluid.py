@@ -172,12 +172,12 @@ class ObjectInFluid:
 class AnimationBlockInFluid:
     def __init__(self, simulation: ObjectInFluid, positions, velocities, acc, t):
         self.simulation = simulation
-        self.object = simulation.object  # This is the TypeOfObject instance
+        self.object = simulation.object  
         self.positions = positions
         self.velocities = velocities
         self.t = t
         self.acc = acc
-        self.height = self.object.height()  # Accessing shape-related methods of the object
+        self.height = self.object.height()  
         self.equilibrium = self.simulation.equilibrium()
 
     def animate(self, interval=30, step=100, canvas_frame=None):
